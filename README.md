@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:2563eb,100:38bdf8&height=180&section=header&text=Boopalan%20Pichandi&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20FinTech%20Architect%20%C2%B7%20AI%20Agent%20Developer&descAlignY=58&descSize=16" alt="Boopalan Pichandi banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0e1a,50:2563eb,100:38bdf8&height=180&section=header&text=Boopalan%20Pichandi&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Founding%20Engineer%20%40%20RhoFi%20%C2%B7%20Built%20rhofi.com&descAlignY=58&descSize=16" alt="Boopalan Pichandi banner" width="100%"/>
 
 <a href="https://stackbyboopalan.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=560&lines=Full-Stack+FinTech+Architect;AI+Agent+Developer;MCP+Algo-Trading+Builder;Secure+Systems+Designer;Platform+Architect+%40+RhoFi" alt="Typing roles"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=560&lines=Founding+Engineer+%40+RhoFi;Built+rhofi.com+(SEBI+RA);RhoFi+Algo+%C2%B7+Algo+Trading;Android+Developer;AI+Agents+%C2%B7+MCP" alt="Typing roles"/>
 </a>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-stackbyboopalan.github.io-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://stackbyboopalan.github.io)
-[![RhoFi](https://img.shields.io/badge/Building-RhoFi-10b981?style=for-the-badge&logo=bitcoin-cash&logoColor=white)](https://rhofi.com)
-[![MCP](https://img.shields.io/badge/Now%20building-MCP%20Algo%20Trading-f59e0b?style=for-the-badge&logo=probot&logoColor=white)](https://stackbyboopalan.github.io/#mcp)
+[![rhofi.com](https://img.shields.io/badge/Built-rhofi.com-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rhofi.com)
+[![RhoFi Algo](https://img.shields.io/badge/Live%20beta-RhoFi%20Algo-38bdf8?style=for-the-badge&logo=probot&logoColor=white)](https://algo.rhofi.com)
+[![MCP](https://img.shields.io/badge/Now%20building-MCP%20Trading%20Agent-f59e0b?style=for-the-badge&logo=probot&logoColor=white)](https://stackbyboopalan.github.io/#mcp)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/boopalanpichandi)
 [![Resume](https://img.shields.io/badge/Resume-PDF-f59e0b?style=for-the-badge&logo=readdotcv&logoColor=white)](https://stackbyboopalan.github.io/assets/Boopalan_Pichandi_Resume.pdf)
 [![Email](https://img.shields.io/badge/Email-proton.me-6d4aff?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:boopalanpichandi@proton.me)
@@ -19,23 +20,32 @@
 
 ## 👋 About me
 
-I'm **Boopalan Pichandi**, a **Full-Stack FinTech Architect** and **AI Agent Developer** based in Bengaluru with **5+ years** building regulated financial platforms. I design the architecture, implement the security and ship the product end-to-end, from React UI to Kubernetes, and the AI agents that turn market research into answers.
+I'm **Boopalan Pichandi**, **Founding Engineer at RhoFi** and the builder of **[rhofi.com](https://rhofi.com)**, based in Bengaluru with **5+ years** in fintech. I lead the product and development team, and I design the architecture, put the security in place and ship the product end-to-end, from the web app and Android app to the cloud and the AI agents.
 
-## 🏦 Currently: Architecting [RhoFi](https://rhofi.com)
+## 🏦 Built: [rhofi.com](https://rhofi.com)
 
-**RhoFi Financial Technologies** · *Full-Stack FinTech Architect & AI Agent Developer* · Mar 2024 – Present
+**RhoFi** · *Founding Engineer · Product & Engineering Lead* · Mar 2024 – Present
 
-RhoFi is a **SEBI-registered research analyst platform** (`INH000025090`) for **stocks, F&O, mutual funds, IPOs and bonds**, with backtested strategies, AI-driven screeners and real-time market insights.
+rhofi.com is RhoFi's **SEBI-registered research and investment-planning platform** (`INH000025090`) for Indian markets. I built it from the first architecture diagram to production.
 
-- 🏗️ **Architecture design**: event-driven microservices on AWS & GCP, Kafka / Pub/Sub market-data pipelines, PostgreSQL (RDS) + Redis, Kubernetes with zero-downtime releases
-- 🛡️ **Security implementation**: OAuth2/JWT, RBAC, encryption in transit & at rest, managed secrets, WAF & rate limiting, audit logging, SAST and dependency scans in CI
-- 💳 **Secure payments**: Razorpay, PhonePe and PayU behind one payment service, with server-side orders, signature/hash verification, verified idempotent webhooks and reconciliation
-- 🚢 **End-to-end delivery**: React.js product UI, Python/Node services, Zerodha/Kite broker integration, CI/CD with **60% shorter** deployment cycles
-- 🤖 **AI agents**: LLM research assistants with scoped read-only tools, retrieval and compliance guardrails
+- 📊 **Product**: research for stocks, F&O, mutual funds, IPOs and bonds, with backtesting, broker-linked orders and an AI research assistant
+- 🏗️ **Architecture**: event-driven microservices and real-time market data on AWS & GCP, PostgreSQL + Redis, Kubernetes with zero-downtime releases
+- 🛡️ **Security & compliance**: OAuth2/JWT, RBAC, encryption in transit & at rest, managed secrets, WAF & rate limiting, security scans in CI, audit trails that support SEBI compliance
+- 💳 **Payments**: one verified payment service across three gateways, with idempotent webhooks and reconciliation
+- 🤖 **AI agents**: LLM research assistant with retrieval and compliance guardrails
+- 🚢 **Delivery**: CI/CD with **60% shorter** deployment cycles, **99.9%** uptime
 
-## 📡 Now building: MCP algo-trading agent *(in progress)*
+## 🤖 RhoFi Algo: automated options trading *(limited beta)*
 
-An **MCP (Model Context Protocol) server** for algorithmic trading. It gives an AI agent typed, permissioned tools to read trade signals, validate entries and place orders through the broker API. Every order passes a risk gate that runs in code, outside the model.
+**[algo.rhofi.com](https://algo.rhofi.com)** · 2026 · built on top of rhofi.com
+
+- ⚙️ Automated options trading with **built-in trade safety**: broker-side stop-losses that are checked continuously, entry checks against real traded prices, and safe retries
+- 🌐 **Web**: live in limited beta
+- 📱 **Android**: native Android app, in internal testing
+
+## 📡 Now building: MCP trading agent *(in development)*
+
+An **MCP (Model Context Protocol) server** that sits on top of RhoFi Algo. It gives an AI agent typed, permissioned tools to read trade signals, validate entries and place orders. Every order passes a risk gate that runs in code, outside the model.
 
 | MCP tool | What it does |
 |---|---|
@@ -43,7 +53,7 @@ An **MCP (Model Context Protocol) server** for algorithmic trading. It gives an 
 | `get_market_data` | Live quotes, OHLC candles and indicators |
 | `validate_entry` | Confirms entry price, trend and volume before acting |
 | `check_risk` | Position size, max loss and exposure limits |
-| `place_order` | Order with stop-loss and target via Zerodha Kite (needs explicit permission) |
+| `place_order` | Order with stop-loss and target through the broker (needs explicit permission) |
 | `get_positions` | Open positions, P&L and order status |
 
 ```mermaid
@@ -60,7 +70,7 @@ Safety: separate read and order tools, server-side risk limits and a kill switch
 
 ```mermaid
 flowchart TB
-    C["Clients<br/>React web · React Native · WhatsApp / push / email · AI chat"]
+    C["Clients<br/>React web · Android app · WhatsApp / push / email · AI chat"]
     E["Edge<br/>CDN · WAF · TLS · rate limiting"]
     G["API gateway<br/>OAuth2 / JWT · RBAC · input validation"]
     subgraph K["Kubernetes services (AWS + GCP)"]
@@ -71,7 +81,7 @@ flowchart TB
       S5[AI agent service]
       S6[Payments · Razorpay / PhonePe / PayU]
       S7[Notifications]
-      S8[Broker API · Kite]
+      S8[Broker API]
     end
     B["Event bus<br/>Apache Kafka · GCP Pub/Sub · Apache Beam"]
     D[("Data<br/>PostgreSQL RDS · Redis · Elasticsearch · S3 · vector index")]
@@ -130,7 +140,7 @@ Keys and salts live in a secrets vault, every transaction has an audit trail, an
 
 - Investor-facing research agent for portfolios, market mood and strategies
 - LLM automation that speeds up analyst research workflows
-- 📡 Now building an MCP server that exposes trading tools to an agent ([see above](#-now-building-mcp-algo-trading-agent-in-progress))
+- 📡 Now building an MCP server that exposes trading tools to an agent ([see above](#-now-building-mcp-trading-agent-in-development))
 - 💬 **Try the live agent** on my portfolio: **[stackbyboopalan.github.io/#agent](https://stackbyboopalan.github.io/#agent)**
 
 ## 📈 Impact
@@ -141,7 +151,7 @@ Keys and salts live in a secrets vault, every transaction has an audit trail, an
 
 ## 🧭 Experience
 
-- **RhoFi Financial Technologies**: Full-Stack FinTech Architect & AI Agent Developer *(Mar 2024 – Present)*
+- **RhoFi**: Founding Engineer · Product & Engineering Lead, builder of rhofi.com and RhoFi Algo *(Mar 2024 – Present)*
 - **HawkMonk FinTech**: DevSecOps Engineer *(Nov 2022 – Feb 2024)*
 - **HawkMonk FinTech**: Full Stack Developer *(May 2021 – Nov 2022)*
 - 🎓 MCA, College of Engineering Guindy (Anna University) · B.Sc. Mathematics, Thiruvalluvar University
@@ -165,7 +175,7 @@ Keys and salts live in a secrets vault, every transaction has an audit trail, an
 
 **Frontend**
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
@@ -199,7 +209,6 @@ Keys and salts live in a secrets vault, every transaction has an audit trail, an
 **AI / ML**
 ![LLM Agents](https://img.shields.io/badge/LLM%20Agents-a78bfa?style=for-the-badge&logo=openaigym&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-0a0e1a?style=for-the-badge&logo=probot&logoColor=white)
-![Kite Connect](https://img.shields.io/badge/Kite%20Connect-387ED1?style=for-the-badge&logo=zerodha&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
@@ -221,7 +230,6 @@ Keys and salts live in a secrets vault, every transaction has an audit trail, an
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/J2NUrnDt)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/boopalanpichandi)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/boopalanpichandi)
 [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@boopalanpichandi)
